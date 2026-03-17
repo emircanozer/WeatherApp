@@ -1,0 +1,5 @@
+WeatherApp/Secrets.xcconfig
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
